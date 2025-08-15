@@ -1,0 +1,9 @@
+[submodule "Personal Info Formatter"]
+	path = Personal Info Formatter
+	url = https://github.com/girishmohakar/Personal-Info-Formatter.git
+[submodule "atm"]
+	path = atm
+	url = https://github.com/girishmohakar/atm.git
+[submodule "cgpa calculator"]
+	path = cgpa calculator
+	url = https://github.com/girishmohakar/cgpa-calculator.git
